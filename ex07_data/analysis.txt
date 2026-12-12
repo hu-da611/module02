@@ -1,0 +1,30 @@
+CLEANING DONE
+- Duplicates removed: 7 (ids 1062, 1063, 1064, 1065, 1066, 1067, 1068).
+- The duplicates are exact copies of 1040, 1028, 1056, 1045, 1016, 1008 and 1039; the lowest id was kept. 68 rows became 61 unique clients.
+- House Stellar kept as 2 rows (1001 on Betelgeuse V, 1061 on Han Wavel): not a duplicate, the planet, revenue and contact are different.
+- Workshop Vega (1039): empty contact filled with the contact of the removed duplicate 1068.
+- Dates converted to YYYY-MM-DD (day first in dd.mm.yy and dd/mm/yyyy; 2-digit years read as 74xx).
+- Amounts converted to numbers: "EUR" and "€" removed, spaces removed, decimal commas replaced by dots.
+- Empty revenue (ids 1002, 1003, 1013, 1014, 1017, 1022, 1023, 1054) set to 0.00: their last order is before 7418.
+- Statuses standardised: active, actif, yes became active; inactive, inactif, no became inactive.
+- Planet names standardised to 6 names: Betelgeuse V, Ursa Minor Beta, Santraginus V, Vogsphere, Han Wavel, Magrathea.
+- Spaces before and after client names removed.
+
+ACTIVE CLIENTS TO FOLLOW UP
+| id | Client | Planet |
+|----|--------|--------|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Protect the top 5 clients during the move: they made 392,945.12 of the 1,059,764.79 total revenue of 7418 (37.1%) with only 5 clients out of 61.
+2. Focus on Vogsphere and Santraginus V, and develop Magrathea: Vogsphere and Santraginus V bring 490,826.57 (46.3%) with 15 clients, while Magrathea has only 6 clients and 105,850.48 (10.0%).
+3. Follow up the 10 active clients above (no order since 7418) and check the status of the 10 clients marked inactive who still ordered in 7418, for 146,923.53 in total (13.9%).
